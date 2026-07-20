@@ -101,4 +101,4 @@ def main(args):
         print("Error: Wrong file, nerd.")
         return
 if __name__ == "__main__":
-    main(["compiler.py", "FakeAssembly.txt", "Hexadecimal"])
+    main(["compiler.py", "FakeAssembly.txt", "Hexadecimal.txt"])
