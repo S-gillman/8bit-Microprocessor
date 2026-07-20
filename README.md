@@ -16,6 +16,8 @@ Simple microprocessor with a few baisic commands
 # Microprocessor info:
 This is for a 8bit microprocessor with a 24bit input. It has 16 registers (0-15) and a few baisic binary commands. It includes a seven bit display.
 There is no calculated timing delay as it has only been simulated virtually.
+Logisim Evolution is needed to open the microprocessor file.
+After converting the commands to machine code, it should be copied into the top PROM below the counter.
 # Command Syntax
 The commands are written simmilar to assembly and is as follows:
 CMD R1,R2,R3,val
